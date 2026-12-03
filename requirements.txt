@@ -1,0 +1,4 @@
+dnslib>=0.9.24
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+websockets>=12.0

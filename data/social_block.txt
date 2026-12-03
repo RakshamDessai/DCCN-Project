@@ -1,0 +1,10 @@
+# NetShield DNS Toggleable Social Media Block Profile
+instagram.com
+tiktok.com
+x.com
+twitter.com
+facebook.com
+fbcdn.net
+threads.net
+snapchat.com
+reddit.com

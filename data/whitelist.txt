@@ -1,0 +1,16 @@
+# NetShield DNS Whitelist Overrides (takes precedence over blocklists)
+# Connectivity & OS captive portal checks
+connectivitycheck.gstatic.com
+clients3.google.com
+clients4.google.com
+msftconnecttest.com
+www.msftconnecttest.com
+detectportal.firefox.com
+captive.apple.com
+ocsp.digicert.com
+ocsp.pki.goog
+github.com
+wikipedia.org
+www.wikipedia.org
+google.com
+www.google.com

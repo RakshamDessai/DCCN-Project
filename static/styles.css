@@ -1,0 +1,196 @@
+/* NetShield DNS design & typography tokens, browser surface polish, and offline fallbacks */
+
+:root {
+  color-scheme: dark;
+  --ns-bg: #0f172a;
+  --ns-surface: #1e293b;
+  --ns-surface-elevated: #273549;
+  --ns-surface-deep: #020617;
+  --ns-border: #334155;
+  --ns-text: #f1f5f9;
+  --ns-muted: #cbd5e1;
+  --ns-accent: #38bdf8;
+  --ns-action: #0369a1;
+  --ns-action-hover: #0284c7;
+  --ns-emerald: #10b981;
+  --ns-rose: #f43f5e;
+  --ns-amber: #f59e0b;
+
+  /* Typographic Role Tokens (Operate Mode) */
+  --ns-font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --ns-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --ns-leading-body: 1.5;
+  --ns-leading-prose: 1.625;
+  --ns-leading-code: 1.6;
+  --ns-tracking-heading: -0.015em;
+  --ns-tracking-caps: 0.06em;
+}
+
+body {
+  background-color: var(--ns-bg);
+  color: var(--ns-text);
+  font-family: var(--ns-font-sans);
+  font-size: 1rem;
+  line-height: var(--ns-leading-body);
+}
+
+h1, h2, h3, h4 {
+  text-wrap: balance;
+}
+
+h1 {
+  letter-spacing: var(--ns-tracking-heading);
+}
+
+p {
+  text-wrap: pretty;
+}
+
+.ns-prose {
+  max-width: 65ch;
+  line-height: var(--ns-leading-prose);
+}
+
+::selection {
+  background: rgba(56, 189, 248, 0.3);
+  color: #ffffff;
+}
+
+.mono {
+  font-family: var(--ns-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+pre.mono {
+  line-height: var(--ns-leading-code);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Uniform uppercase table header & label tracking */
+thead th {
+  font-weight: 600;
+  letter-spacing: var(--ns-tracking-caps);
+}
+
+/* Focus rings across interactive controls */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--ns-accent);
+  outline-offset: 2px;
+}
+
+/* Custom subtle dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--ns-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--ns-border);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Offline zero-specificity fallback rules (overridden cleanly by Tailwind Play CDN when online) */
+:where(.max-w-7xl) { max-width: 80rem; margin-inline: auto; }
+:where(.flex) { display: flex; }
+:where(.flex-wrap) { flex-wrap: wrap; }
+:where(.items-center) { align-items: center; }
+:where(.justify-between) { justify-content: space-between; }
+:where(.grid) { display: grid; gap: 1rem; }
+:where(.gap-3) { gap: 0.75rem; }
+:where(.gap-4) { gap: 1rem; }
+:where(.gap-6) { gap: 1.5rem; }
+:where(.p-4) { padding: 1rem; }
+:where(.p-5) { padding: 1.25rem; }
+:where(.px-4) { padding-inline: 1rem; }
+:where(.py-3) { padding-block: 0.75rem; }
+:where(.space-y-4 > * + *) { margin-top: 1rem; }
+:where(.space-y-5 > * + *) { margin-top: 1.25rem; }
+:where(.space-y-6 > * + *) { margin-top: 1.5rem; }
+:where(.rounded-xl) { border-radius: 0.75rem; }
+:where([class*="bg-slate-800"]) { background-color: var(--ns-surface); }
+:where([class*="bg-slate-950"]) { background-color: var(--ns-surface-deep); }
+:where([class*="border-slate-700"]) { border: 1px solid var(--ns-border); }
+:where(button) { cursor: pointer; color: inherit; background: transparent; border: 1px solid transparent; border-radius: 0.5rem; }
+:where(input, select) { background-color: var(--ns-bg); color: var(--ns-text); border: 1px solid var(--ns-border); border-radius: 0.5rem; padding: 0.5rem 0.75rem; }
+:where(table) { width: 100%; border-collapse: collapse; }
+:where(th, td) { padding: 0.65rem 1rem; text-align: left; }
+
+.hidden {
+  display: none !important;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.tab-btn {
+  white-space: nowrap;
+  flex-shrink: 0;
+  scroll-snap-align: start;
+}
+
+.ns-tablist {
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+}
+
+/* Safe-area aware floating regions */
+.ns-safe-toast {
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  right: max(1rem, env(safe-area-inset-right));
+}
+
+.ns-safe-modal {
+  padding: max(1rem, env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right)) max(1rem, env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
+}
+
+.tab-btn.active {
+  background-color: rgba(56, 189, 248, 0.14);
+  color: #7dd3fc;
+  border-color: rgba(56, 189, 248, 0.55);
+}
+
+.query-row {
+  transition: background-color 120ms ease;
+}
+.query-row:hover {
+  background-color: rgba(51, 65, 85, 0.55);
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+.live-dot {
+  animation: pulse-dot 1.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .live-dot {
+    animation: none;
+    opacity: 1;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

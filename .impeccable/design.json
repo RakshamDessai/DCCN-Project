@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T18:09:00+05:30",
+  "title": "Design System: NetShield DNS",
+  "extensions": {
+    "colorMeta": {
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Midnight Slate Canvas",
+        "canonical": "#0f172a",
+        "tonalRamp": ["#020617", "#0b1120", "#0f172a", "#1e293b", "#334155", "#64748b", "#94a3b8", "#f1f5f9"]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Console Slate Surface",
+        "canonical": "#1e293b",
+        "tonalRamp": ["#0b1120", "#131c2e", "#1e293b", "#273549", "#334155", "#475569", "#94a3b8", "#e2e8f0"]
+      },
+      "surface-elevated": {
+        "role": "neutral",
+        "displayName": "Elevated Slate",
+        "canonical": "#273549",
+        "tonalRamp": ["#0f172a", "#1e293b", "#273549", "#334155", "#475569", "#64748b", "#cbd5e1", "#f8fafc"]
+      },
+      "surface-deep": {
+        "role": "neutral",
+        "displayName": "Obsidian Wire Well",
+        "canonical": "#020617",
+        "tonalRamp": ["#020617", "#090f1f", "#0f172a", "#1e293b", "#334155", "#475569", "#94a3b8", "#e2e8f0"]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Hairline Slate Border",
+        "canonical": "#334155",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#f1f5f9"]
+      },
+      "text-primary": {
+        "role": "neutral",
+        "displayName": "Crisp Slate White",
+        "canonical": "#f1f5f9",
+        "tonalRamp": ["#0f172a", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#e2e8f0", "#f8fafc"]
+      },
+      "text-secondary": {
+        "role": "neutral",
+        "displayName": "Projection Muted Slate",
+        "canonical": "#cbd5e1",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#f1f5f9"]
+      },
+      "accent-sky": {
+        "role": "primary",
+        "displayName": "Telemetry Cyan-Sky",
+        "canonical": "#38bdf8",
+        "tonalRamp": ["#082f49", "#0c4a6e", "#0369a1", "#0284c7", "#0ea5e9", "#38bdf8", "#7dd3fc", "#e0f2fe"]
+      },
+      "action-primary": {
+        "role": "primary",
+        "displayName": "Deep Cerulean Action",
+        "canonical": "#0369a1",
+        "tonalRamp": ["#082f49", "#0c4a6e", "#075985", "#0369a1", "#0284c7", "#38bdf8", "#7dd3fc", "#e0f2fe"]
+      },
+      "action-primary-hover": {
+        "role": "primary",
+        "displayName": "Cerulean Hover",
+        "canonical": "#0284c7",
+        "tonalRamp": ["#082f49", "#0c4a6e", "#075985", "#0369a1", "#0284c7", "#38bdf8", "#7dd3fc", "#e0f2fe"]
+      },
+      "status-healthy": {
+        "role": "secondary",
+        "displayName": "Protected Emerald",
+        "canonical": "#10b981",
+        "tonalRamp": ["#022c22", "#064e3b", "#047857", "#059669", "#10b981", "#34d399", "#6ee7b7", "#d1fae5"]
+      },
+      "status-healthy-action": {
+        "role": "secondary",
+        "displayName": "Emerald Recovery",
+        "canonical": "#047857",
+        "tonalRamp": ["#022c22", "#064e3b", "#065f46", "#047857", "#059669", "#10b981", "#6ee7b7", "#d1fae5"]
+      },
+      "status-blocked": {
+        "role": "secondary",
+        "displayName": "Sinkhole Rose",
+        "canonical": "#f43f5e",
+        "tonalRamp": ["#4c0519", "#881337", "#be123c", "#e11d48", "#f43f5e", "#fb7185", "#fda4af", "#ffe4e6"]
+      },
+      "status-warning": {
+        "role": "secondary",
+        "displayName": "Failover Amber",
+        "canonical": "#f59e0b",
+        "tonalRamp": ["#451a03", "#78350f", "#b45309", "#d97706", "#f59e0b", "#fbbf24", "#fde68a", "#fef3c7"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display & KPI", "purpose": "Console brand title and top-level telemetry KPI numbers." },
+      "headline": { "displayName": "Section Headline", "purpose": "Panel and section headings (18px, balanced wrap)." },
+      "title": { "displayName": "Modal / Sub-panel Title", "purpose": "Packet Dissector modal title and uppercase sub-panel headings." },
+      "body": { "displayName": "Body & Controls", "purpose": "Form controls, table cells, banners, and setup prose." },
+      "label": { "displayName": "Table & Field Label", "purpose": "Uppercase tracked KPI labels, thead headers, and RFC 1035 bit labels." },
+      "mono": { "displayName": "Wire & Protocol Mono", "purpose": "Tabular IPs, CIDR masks, domain names, latencies, and hex dumps." }
+    },
+    "shadows": [
+      { "name": "modal-elevation", "value": "0 25px 50px -12px rgba(0, 0, 0, 0.55)", "purpose": "Floating Packet Dissector Modal and Block Page card." },
+      { "name": "toast-elevation", "value": "0 20px 25px -5px rgba(0, 0, 0, 0.45)", "purpose": "Floating status toasts layered at z-60 above modals." }
+    ],
+    "motion": [
+      { "name": "hover-transition", "value": "120ms ease", "purpose": "Subtle row and button background transitions (reduced under prefers-reduced-motion)." },
+      { "name": "live-dot-pulse", "value": "1.8s ease-in-out infinite", "purpose": "Connected WebSocket indicator dot opacity pulse." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-contrast cerulean action button for form submits and Block Page return CTA.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\">Save Policy</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 8px 16px; border-radius: 8px; border: none; background: var(--ns-action, #0369a1); color: #ffffff; font-size: 14px; font-weight: 500; cursor: pointer; transition: background-color 150ms ease; } .ds-btn-primary:hover { background: var(--ns-action-hover, #0284c7); } .ds-btn-primary:focus-visible { outline: 2px solid var(--ns-accent, #38bdf8); outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Control Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Slate utility button for Hotspot Guide, Flush, Probe Now, and Inspect actions.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\">Probe Now</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; min-height: 38px; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--ns-border, #334155); background: var(--ns-surface, #1e293b); color: var(--ns-text, #f1f5f9); font-size: 12px; font-weight: 500; cursor: pointer; transition: background-color 150ms ease; } .ds-btn-secondary:hover { background: #334155; } .ds-btn-secondary:focus-visible { outline: 2px solid var(--ns-accent, #38bdf8); outline-offset: 2px; }"
+    },
+    {
+      "name": "Recovery Button",
+      "kind": "button",
+      "refersTo": "button-recovery",
+      "description": "Emerald AA-compliant recovery button for Resume Protection and Restore Upstream.",
+      "html": "<button type=\"button\" class=\"ds-btn-recovery\">Resume Protection</button>",
+      "css": ".ds-btn-recovery { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 8px 14px; border-radius: 8px; border: none; background: #047857; color: #ffffff; font-size: 12px; font-weight: 600; cursor: pointer; transition: background-color 150ms ease; } .ds-btn-recovery:hover { background: #059669; } .ds-btn-recovery:focus-visible { outline: 2px solid var(--ns-accent, #38bdf8); outline-offset: 2px; }"
+    },
+    {
+      "name": "Protocol Status Chip",
+      "kind": "chip",
+      "refersTo": "status-badge",
+      "description": "Monospace resolution badge combining hue, dashed/solid border, and geometric dot.",
+      "html": "<div style=\"display:flex;gap:8px;flex-wrap:wrap;\"><span class=\"ds-chip ds-chip-allowed\"><span class=\"ds-dot ds-dot-sky\"></span>ALLOWED</span><span class=\"ds-chip ds-chip-cached\"><span class=\"ds-dot ds-dot-emerald\"></span>CACHED</span><span class=\"ds-chip ds-chip-blocked\"><span class=\"ds-dot ds-dot-rose\"></span>BLOCKED</span></div>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; gap: 6px; padding: 2px 8px; border-radius: 4px; font-family: ui-monospace, Consolas, monospace; font-size: 12px; font-weight: 500; } .ds-chip-allowed { background: rgba(56, 189, 248, 0.15); color: #bae6fd; border: 1px solid rgba(56, 189, 248, 0.45); } .ds-chip-cached { background: rgba(16, 185, 129, 0.15); color: #a7f3d0; border: 1px dashed rgba(16, 185, 129, 0.45); } .ds-chip-blocked { background: rgba(244, 63, 94, 0.15); color: #fecdd3; border: 1px solid rgba(244, 63, 94, 0.45); } .ds-dot { width: 6px; height: 6px; border-radius: 2px; } .ds-dot-sky { background: #38bdf8; } .ds-dot-emerald { background: #34d399; } .ds-dot-rose { background: #fb7185; }"
+    },
+    {
+      "name": "Console Input Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Deep slate monospace/text input field with high-contrast placeholder and focus ring.",
+      "html": "<input type=\"text\" class=\"ds-input\" placeholder=\"IP or CIDR (192.168.137.0/24)\" />",
+      "css": ".ds-input { width: 100%; min-height: 40px; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--ns-border, #334155); background: var(--ns-bg, #0f172a); color: var(--ns-text, #f1f5f9); font-family: ui-monospace, Consolas, monospace; font-size: 14px; } .ds-input::placeholder { color: #94a3b8; } .ds-input:focus-visible { outline: 2px solid var(--ns-accent, #38bdf8); outline-offset: 2px; }"
+    },
+    {
+      "name": "Section Navigation Tabs",
+      "kind": "nav",
+      "refersTo": "tab-active",
+      "description": "Scroll-snap WAI-ARIA tablist with sky-tinted active pill.",
+      "html": "<nav class=\"ds-tablist\"><button type=\"button\" class=\"ds-tab ds-tab-active\">Overview</button><button type=\"button\" class=\"ds-tab\">Live Query Log</button><button type=\"button\" class=\"ds-tab\">Diagnostics</button></nav>",
+      "css": ".ds-tablist { display: flex; gap: 8px; padding-bottom: 12px; border-bottom: 1px solid #1e293b; } .ds-tab { padding: 8px 16px; min-height: 40px; border-radius: 8px; border: 1px solid transparent; background: transparent; color: #cbd5e1; font-size: 14px; font-weight: 500; cursor: pointer; } .ds-tab:hover { background: #1e293b; } .ds-tab-active { background: rgba(56, 189, 248, 0.14); color: #7dd3fc; border-color: rgba(56, 189, 248, 0.55); } .ds-tab:focus-visible { outline: 2px solid var(--ns-accent, #38bdf8); outline-offset: 2px; }"
+    },
+    {
+      "name": "Hairline Telemetry Card",
+      "kind": "card",
+      "refersTo": "card-panel",
+      "description": "Flat slate telemetry panel with shield header icon and 1px hairline border.",
+      "html": "<div class=\"ds-card\"><div class=\"ds-card-head\"><span class=\"ds-icon\"><svg width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M12 3l7 4v5c0 5-3.5 8.5-7 9-3.5-.5-7-4-7-9V7l7-4z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M9 12l2 2 4-4\"/></svg></span><span class=\"ds-card-label\">Total Queries</span></div><div class=\"ds-card-value\">1,042</div></div>",
+      "css": ".ds-card { background: var(--ns-surface, #1e293b); border: 1px solid var(--ns-border, #334155); border-radius: 12px; padding: 16px 20px; color: var(--ns-text, #f1f5f9); } .ds-card-head { display: flex; align-items: center; gap: 8px; } .ds-icon { color: #38bdf8; display: inline-flex; } .ds-card-label { font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; color: #cbd5e1; } .ds-card-value { margin-top: 8px; font-family: ui-monospace, Consolas, monospace; font-variant-numeric: tabular-nums; font-size: 24px; font-weight: 700; color: #f8fafc; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Packet-First Telemetry Console",
+    "overview": "NetShield DNS is an AdGuard Home-inspired dark security workbench engineered for live network administration and Semester V DCCN lab demonstrations. Every surface prioritizes immediate operational scanability—putting real-time DNS filtering metrics, RTT-based upstream routing, per-device CIDR policies, and wire-level RFC 1035 packet dissection in front of the operator with zero build tooling or decorative clutter.\n\nInstead of mimicking a marketing SaaS dashboard with heavy drop shadows or stacked cards, the console relies on disciplined flat slate layers separated by crisp `1px` hairlines (`gap-px` grids and divider rows). Semantic status hues carry strict protocol meaning so operators and evaluators on a classroom projector can distinguish upstream resolution, TTL cache hits, `0.0.0.0` sinkholes, and failover states at a glance.",
+    "keyCharacteristics": [
+      "Zero-build static architecture (static/index.html, static/styles.css, static/app.js) served directly by FastAPI with offline zero-specificity :where(...) CSS fallbacks and inline chart fallbacks when external CDNs are unreachable.",
+      "Flat hairline-layered slate surfaces (#0f172a canvas, #1e293b panels, #020617 wire wells) with elevation shadows reserved strictly for floating modals and toast alerts.",
+      "Strict WCAG AA projection legibility (>=4.5:1 body/button contrast, tabular-nums alignment across all counters and latencies, and geometric non-color cues alongside semantic colors)."
+    ],
+    "rules": [
+      {
+        "name": "The Non-Color Cue Rule",
+        "body": "Color never stands alone: Blocked Queries pairs Sinkhole Rose with a dashed chart stroke and triangle point markers, CACHED and BLOCK_PAGE badges pair hue with dashed borders and rotated square/diamond glyphs, and ACTIVE/DOWN upstream nodes pair semantic dots with explicit uppercase pills.",
+        "section": "colors"
+      },
+      {
+        "name": "The AA Button Floor Rule",
+        "body": "White text on solid primary or recovery buttons always uses #0369a1 (action-primary) or #047857 (status-healthy-action)—never lighter midtones whose contrast drops below 4.5:1.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Lock Rule",
+        "body": "Every live counter, timestamp, latency (ms), RTT figure, and byte offset uses tabular-nums so streaming updates never shift column edges.",
+        "section": "typography"
+      },
+      {
+        "name": "The No-Nested-Cards Rule",
+        "body": "Containers never nest rounded bordered cards inside rounded bordered cards: multi-item groups inside a panel use gap-px hairline grids (#kpi-strip, #list-counts-grid, modal summary & 12-byte header grids) or divide-y list rows (#upstream-cards).",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use gap-px hairline grids or divide-y rows for grouped metrics and lists so no container nests rounded cards inside rounded cards.",
+      "Do pair semantic status colors with geometric markers, dashed/solid borders, or chart dash patterns and tabular-nums alignment.",
+      "Do maintain >=4.5:1 contrast on every button and label (#0369a1 sky action, #047857 emerald recovery, #cbd5e1 muted text) and keep all interactive controls keyboard-accessible with :focus-visible rings.",
+      "Do guard external CDN dependencies (Chart) and keep zero-specificity :where(...) offline fallbacks intact so the console runs cleanly on an isolated laptop hotspot."
+    ],
+    "donts": [
+      "Don't place Simulate Failure buttons on standby nodes or execute destructive clears (Flush, Clear, Delete Policy) without inline two-step confirmation.",
+      "Don't drop text sizes below 12px (0.75rem) or leave multi-line prose unconstrained past 65ch.",
+      "Don't introduce Node.js, npm, or frontend build steps—all styles and scripts must remain static assets served directly by FastAPI.",
+      "Don't render toast regions at equal or lower z-index than #packet-modal (z-50); floating notifications must remain at z-[60] above any open dialog."
+    ]
+  }
+}
